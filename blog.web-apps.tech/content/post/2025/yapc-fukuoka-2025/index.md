@@ -82,7 +82,7 @@ YAPCはPerlのイベントで、“Yet Another Perl Conference"の略です。X�
 
 二日を通して、すぎゃーんさんの趣味プログラミングの話が良かったですね。近年は何かとコードを書かないことがうれしいと言われがちですが、個人的には共感できなくて、コードを書くのが一番楽しくてこの仕事をしているのに、コードを書くところを持って行かれたら一番良いところがなくなっているだろう、と思っていたのですが、すぎゃーんさんの発表では「コードを書くのって楽しいよね！」を主張してくれて、なんだか救われたような気持ちになりました。
 
-二日目は懇親会があり、いろいろなひとと話せました。良かった良かった。ビールを飲むカメラマンや、次回のYAPCのco-organizerやろうよ、等と声をかけたりかけられたりする[@karupanerura](https://x.com/karupanerura] sanと[@magnoria_k](https://x.com/magnolia_k_) sanを眺めたりもしました:
+二日目は懇親会があり、いろいろなひとと話せました。良かった良かった。ビールを飲むカメラマンや、次回のYAPCのco-organizerやろうよ、等と声をかけたりかけられたりする[@karupanerura](https://x.com/karupanerura) sanと[@magnoria_k](https://x.com/magnolia_k_) sanを眺めたりもしました:
 
 ![八木さん](images/yagi.jpg)
 ![magnoria_k and karupanerura](images/next_yapc_organizer.jpg)
