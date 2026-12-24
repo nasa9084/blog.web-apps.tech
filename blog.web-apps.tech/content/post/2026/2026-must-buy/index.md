@@ -4,9 +4,6 @@ author: nasa9084
 date: 2026-12-24T21:49:18+09:00
 tags:
   - '2026'
-cover:
-  image: images/
-  relative: true
 slug: 2026-must-buy
 ---
 この記事は[whywaita Advent Calendar 2026](https://adventar.org/calendars/13082)の24日目の記事です。メリクリ！
